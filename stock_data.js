@@ -1,4 +1,4 @@
-// 產生於 2026-12-13  26 檔
+// 產生於 2026-12-20  26 檔
 const stockData = {
   "00632R": {
     "ticker": "00632R",
@@ -1702,6 +1702,56 @@ const stockData = {
         "kd": 78.8,
         "range8": 1.62,
         "bullbear": 1.27
+      },
+      {
+        "date": "2026/12/14",
+        "close": 11.84,
+        "high": 11.84,
+        "low": 10.42,
+        "change": -0.15,
+        "kd": 82.78,
+        "range8": 1.42,
+        "bullbear": 1.17
+      },
+      {
+        "date": "2026/12/15",
+        "close": 12.09,
+        "high": 12.14,
+        "low": 10.39,
+        "change": 0.25,
+        "kd": 87.57,
+        "range8": 1.75,
+        "bullbear": 1.53
+      },
+      {
+        "date": "2026/12/16",
+        "close": 11.85,
+        "high": 12.53,
+        "low": 11.0,
+        "change": -0.24,
+        "kd": 81.12,
+        "range8": 1.53,
+        "bullbear": 1.24
+      },
+      {
+        "date": "2026/12/17",
+        "close": 11.35,
+        "high": 11.58,
+        "low": 11.19,
+        "change": -0.5,
+        "kd": 61.71,
+        "range8": 0.39,
+        "bullbear": 0.24
+      },
+      {
+        "date": "2026/12/18",
+        "close": 11.37,
+        "high": 11.48,
+        "low": 11.03,
+        "change": 0.02,
+        "kd": 48.7,
+        "range8": 0.45,
+        "bullbear": 0.21
       }
     ]
   },
@@ -3427,6 +3477,56 @@ const stockData = {
         "kd": 23.31,
         "range8": 0.75,
         "bullbear": 0.17
+      },
+      {
+        "date": "2026/12/14",
+        "close": 17.1,
+        "high": 17.7,
+        "low": 17.05,
+        "change": 0.0,
+        "kd": 17.62,
+        "range8": 0.65,
+        "bullbear": 0.11
+      },
+      {
+        "date": "2026/12/15",
+        "close": 16.95,
+        "high": 17.7,
+        "low": 16.9,
+        "change": -0.15,
+        "kd": 13.83,
+        "range8": 0.8,
+        "bullbear": 0.11
+      },
+      {
+        "date": "2026/12/16",
+        "close": 16.95,
+        "high": 17.5,
+        "low": 16.7,
+        "change": 0.0,
+        "kd": 17.55,
+        "range8": 0.8,
+        "bullbear": 0.14
+      },
+      {
+        "date": "2026/12/17",
+        "close": 17.1,
+        "high": 17.55,
+        "low": 17.0,
+        "change": 0.15,
+        "kd": 25.03,
+        "range8": 0.55,
+        "bullbear": 0.13
+      },
+      {
+        "date": "2026/12/18",
+        "close": 17.5,
+        "high": 17.7,
+        "low": 17.25,
+        "change": 0.4,
+        "kd": 43.35,
+        "range8": 0.45,
+        "bullbear": 0.19
       }
     ]
   },
@@ -4942,6 +5042,56 @@ const stockData = {
         "kd": 53.38,
         "range8": 1.55,
         "bullbear": 0.82
+      },
+      {
+        "date": "2026/12/14",
+        "close": 18.25,
+        "high": 19.1,
+        "low": 17.9,
+        "change": -0.55,
+        "kd": 42.69,
+        "range8": 1.2,
+        "bullbear": 0.51
+      },
+      {
+        "date": "2026/12/15",
+        "close": 18.15,
+        "high": 18.4,
+        "low": 17.95,
+        "change": -0.1,
+        "kd": 34.47,
+        "range8": 0.45,
+        "bullbear": 0.15
+      },
+      {
+        "date": "2026/12/16",
+        "close": 18.05,
+        "high": 18.05,
+        "low": 17.5,
+        "change": -0.1,
+        "kd": 28.8,
+        "range8": 0.55,
+        "bullbear": 0.15
+      },
+      {
+        "date": "2026/12/17",
+        "close": 18.55,
+        "high": 18.55,
+        "low": 17.85,
+        "change": 0.5,
+        "kd": 30.31,
+        "range8": 0.7,
+        "bullbear": 0.21
+      },
+      {
+        "date": "2026/12/18",
+        "close": 18.35,
+        "high": 19.35,
+        "low": 17.9,
+        "change": -0.2,
+        "kd": 29.2,
+        "range8": 1.45,
+        "bullbear": 0.42
       }
     ]
   },
@@ -6617,6 +6767,56 @@ const stockData = {
         "kd": 33.38,
         "range8": 0.7,
         "bullbear": 0.23
+      },
+      {
+        "date": "2026/12/14",
+        "close": 10.9,
+        "high": 11.75,
+        "low": 10.8,
+        "change": -0.3,
+        "kd": 25.76,
+        "range8": 0.95,
+        "bullbear": 0.24
+      },
+      {
+        "date": "2026/12/15",
+        "close": 10.9,
+        "high": 11.75,
+        "low": 10.8,
+        "change": 0.0,
+        "kd": 20.68,
+        "range8": 0.95,
+        "bullbear": 0.19
+      },
+      {
+        "date": "2026/12/16",
+        "close": 11.2,
+        "high": 11.4,
+        "low": 10.8,
+        "change": 0.3,
+        "kd": 27.82,
+        "range8": 0.6,
+        "bullbear": 0.16
+      },
+      {
+        "date": "2026/12/17",
+        "close": 11.25,
+        "high": 11.35,
+        "low": 11.15,
+        "change": 0.05,
+        "kd": 41.62,
+        "range8": 0.2,
+        "bullbear": 0.08
+      },
+      {
+        "date": "2026/12/18",
+        "close": 11.05,
+        "high": 11.35,
+        "low": 11.05,
+        "change": -0.2,
+        "kd": 40.57,
+        "range8": 0.3,
+        "bullbear": 0.12
       }
     ]
   },
@@ -8322,6 +8522,56 @@ const stockData = {
         "kd": 19.16,
         "range8": 5911.53,
         "bullbear": 1132.64
+      },
+      {
+        "date": "2026/12/14",
+        "close": 37028.171875,
+        "high": 42212.9805,
+        "low": 36908.3711,
+        "change": 213.78,
+        "kd": 14.38,
+        "range8": 5304.6094,
+        "bullbear": 762.8
+      },
+      {
+        "date": "2026/12/15",
+        "close": 36102.05859375,
+        "high": 42466.6289,
+        "low": 35980.8711,
+        "change": -926.11,
+        "kd": 10.21,
+        "range8": 6485.7578,
+        "bullbear": 662.19
+      },
+      {
+        "date": "2026/12/16",
+        "close": 36866.51953125,
+        "high": 40456.6719,
+        "low": 34847.8789,
+        "change": 764.46,
+        "kd": 15.64,
+        "range8": 5608.793,
+        "bullbear": 877.21
+      },
+      {
+        "date": "2026/12/17",
+        "close": 38267.23046875,
+        "high": 39253.9492,
+        "low": 37487.8516,
+        "change": 1400.71,
+        "kd": 30.75,
+        "range8": 1766.0977,
+        "bullbear": 543.07
+      },
+      {
+        "date": "2026/12/18",
+        "close": 38437.37890625,
+        "high": 39409.0391,
+        "low": 38131.2891,
+        "change": 170.14,
+        "kd": 45.67,
+        "range8": 1277.75,
+        "bullbear": 583.54
       }
     ]
   },
@@ -10047,6 +10297,56 @@ const stockData = {
         "kd": 36.01,
         "range8": 1.3,
         "bullbear": 0.46
+      },
+      {
+        "date": "2026/12/14",
+        "close": 19.45,
+        "high": 20.7,
+        "low": 19.4,
+        "change": -0.4,
+        "kd": 24.96,
+        "range8": 1.3,
+        "bullbear": 0.32
+      },
+      {
+        "date": "2026/12/15",
+        "close": 19.1,
+        "high": 20.8,
+        "low": 18.85,
+        "change": -0.35,
+        "kd": 20.91,
+        "range8": 1.95,
+        "bullbear": 0.4
+      },
+      {
+        "date": "2026/12/16",
+        "close": 19.2,
+        "high": 20.0,
+        "low": 18.4,
+        "change": 0.1,
+        "kd": 25.05,
+        "range8": 1.6,
+        "bullbear": 0.4
+      },
+      {
+        "date": "2026/12/17",
+        "close": 19.65,
+        "high": 20.45,
+        "low": 19.25,
+        "change": 0.45,
+        "kd": 37.03,
+        "range8": 1.2,
+        "bullbear": 0.44
+      },
+      {
+        "date": "2026/12/18",
+        "close": 19.5,
+        "high": 20.45,
+        "low": 19.5,
+        "change": -0.15,
+        "kd": 42.57,
+        "range8": 0.95,
+        "bullbear": 0.4
       }
     ]
   },
@@ -11772,6 +12072,56 @@ const stockData = {
         "kd": 14.79,
         "range8": 2.2,
         "bullbear": 0.32
+      },
+      {
+        "date": "2026/12/14",
+        "close": 23.5,
+        "high": 25.1,
+        "low": 23.35,
+        "change": 0.0,
+        "kd": 12.89,
+        "range8": 1.75,
+        "bullbear": 0.22
+      },
+      {
+        "date": "2026/12/15",
+        "close": 23.0,
+        "high": 25.25,
+        "low": 22.9,
+        "change": -0.5,
+        "kd": 10.01,
+        "range8": 2.35,
+        "bullbear": 0.23
+      },
+      {
+        "date": "2026/12/16",
+        "close": 23.0,
+        "high": 24.6,
+        "low": 22.35,
+        "change": 0.0,
+        "kd": 14.14,
+        "range8": 2.25,
+        "bullbear": 0.31
+      },
+      {
+        "date": "2026/12/17",
+        "close": 23.15,
+        "high": 24.55,
+        "low": 23.0,
+        "change": 0.15,
+        "kd": 21.28,
+        "range8": 1.55,
+        "bullbear": 0.32
+      },
+      {
+        "date": "2026/12/18",
+        "close": 23.6,
+        "high": 24.45,
+        "low": 23.3,
+        "change": 0.45,
+        "kd": 33.13,
+        "range8": 1.15,
+        "bullbear": 0.38
       }
     ]
   },
@@ -14437,6 +14787,56 @@ const stockData = {
         "kd": 16.82,
         "range8": 350.0,
         "bullbear": 58.87
+      },
+      {
+        "date": "2026/12/14",
+        "close": 2050.0,
+        "high": 2330.0,
+        "low": 2030.0,
+        "change": 40.0,
+        "kd": 15.98,
+        "range8": 300.0,
+        "bullbear": 47.94
+      },
+      {
+        "date": "2026/12/15",
+        "close": 2000.0,
+        "high": 2335.0,
+        "low": 1995.0,
+        "change": -50.0,
+        "kd": 11.14,
+        "range8": 340.0,
+        "bullbear": 37.87
+      },
+      {
+        "date": "2026/12/16",
+        "close": 2020.0,
+        "high": 2235.0,
+        "low": 1960.0,
+        "change": 20.0,
+        "kd": 12.76,
+        "range8": 275.0,
+        "bullbear": 35.09
+      },
+      {
+        "date": "2026/12/17",
+        "close": 2090.0,
+        "high": 2150.0,
+        "low": 2060.0,
+        "change": 70.0,
+        "kd": 24.26,
+        "range8": 90.0,
+        "bullbear": 21.83
+      },
+      {
+        "date": "2026/12/18",
+        "close": 2125.0,
+        "high": 2165.0,
+        "low": 2100.0,
+        "change": 35.0,
+        "kd": 43.0,
+        "range8": 65.0,
+        "bullbear": 27.95
       }
     ]
   },
@@ -16162,6 +16562,56 @@ const stockData = {
         "kd": 41.4,
         "range8": 0.39,
         "bullbear": 0.16
+      },
+      {
+        "date": "2026/12/14",
+        "close": 6.77,
+        "high": 7.43,
+        "low": 6.75,
+        "change": -0.23,
+        "kd": 28.58,
+        "range8": 0.68,
+        "bullbear": 0.19
+      },
+      {
+        "date": "2026/12/15",
+        "close": 6.69,
+        "high": 7.38,
+        "low": 6.6,
+        "change": -0.08,
+        "kd": 22.67,
+        "range8": 0.78,
+        "bullbear": 0.17
+      },
+      {
+        "date": "2026/12/16",
+        "close": 6.75,
+        "high": 7.34,
+        "low": 6.46,
+        "change": 0.06,
+        "kd": 25.62,
+        "range8": 0.88,
+        "bullbear": 0.22
+      },
+      {
+        "date": "2026/12/17",
+        "close": 6.74,
+        "high": 7.26,
+        "low": 6.66,
+        "change": -0.01,
+        "kd": 27.69,
+        "range8": 0.6,
+        "bullbear": 0.16
+      },
+      {
+        "date": "2026/12/18",
+        "close": 6.74,
+        "high": 7.27,
+        "low": 6.6,
+        "change": 0.0,
+        "kd": 29.98,
+        "range8": 0.67,
+        "bullbear": 0.2
       }
     ]
   },
@@ -17887,6 +18337,56 @@ const stockData = {
         "kd": 24.7,
         "range8": 980.0,
         "bullbear": 242.06
+      },
+      {
+        "date": "2026/12/14",
+        "close": 3915.0,
+        "high": 4650.0,
+        "low": 3905.0,
+        "change": 20.0,
+        "kd": 17.32,
+        "range8": 745.0,
+        "bullbear": 129.03
+      },
+      {
+        "date": "2026/12/15",
+        "close": 3875.0,
+        "high": 4740.0,
+        "low": 3805.0,
+        "change": -40.0,
+        "kd": 14.04,
+        "range8": 935.0,
+        "bullbear": 131.27
+      },
+      {
+        "date": "2026/12/16",
+        "close": 4050.0,
+        "high": 4280.0,
+        "low": 3650.0,
+        "change": 175.0,
+        "kd": 21.59,
+        "range8": 630.0,
+        "bullbear": 136.01
+      },
+      {
+        "date": "2026/12/17",
+        "close": 4280.0,
+        "high": 4380.0,
+        "low": 3990.0,
+        "change": 230.0,
+        "kd": 39.25,
+        "range8": 390.0,
+        "bullbear": 153.07
+      },
+      {
+        "date": "2026/12/18",
+        "close": 4030.0,
+        "high": 4455.0,
+        "low": 3965.0,
+        "change": -250.0,
+        "kd": 41.16,
+        "range8": 490.0,
+        "bullbear": 201.68
       }
     ]
   },
@@ -19612,6 +20112,56 @@ const stockData = {
         "kd": 41.78,
         "range8": 7.5,
         "bullbear": 3.13
+      },
+      {
+        "date": "2026/12/14",
+        "close": 104.5,
+        "high": 125.5,
+        "low": 103.5,
+        "change": -2.5,
+        "kd": 28.93,
+        "range8": 22.0,
+        "bullbear": 6.36
+      },
+      {
+        "date": "2026/12/15",
+        "close": 97.8,
+        "high": 134.5,
+        "low": 97.8,
+        "change": -6.7,
+        "kd": 19.29,
+        "range8": 36.7,
+        "bullbear": 7.07
+      },
+      {
+        "date": "2026/12/16",
+        "close": 102.5,
+        "high": 123.0,
+        "low": 91.3,
+        "change": 4.7,
+        "kd": 21.5,
+        "range8": 31.7,
+        "bullbear": 6.81
+      },
+      {
+        "date": "2026/12/17",
+        "close": 112.5,
+        "high": 116.0,
+        "low": 107.0,
+        "change": 10.0,
+        "kd": 36.63,
+        "range8": 9.0,
+        "bullbear": 3.29
+      },
+      {
+        "date": "2026/12/18",
+        "close": 110.5,
+        "high": 120.5,
+        "low": 103.5,
+        "change": -2.0,
+        "kd": 46.34,
+        "range8": 17.0,
+        "bullbear": 7.87
       }
     ]
   },
@@ -21337,6 +21887,56 @@ const stockData = {
         "kd": 40.06,
         "range8": 6.1,
         "bullbear": 2.44
+      },
+      {
+        "date": "2026/12/14",
+        "close": 32.35,
+        "high": 37.95,
+        "low": 32.05,
+        "change": -0.15,
+        "kd": 28.62,
+        "range8": 5.9,
+        "bullbear": 1.68
+      },
+      {
+        "date": "2026/12/15",
+        "close": 31.4,
+        "high": 37.45,
+        "low": 31.4,
+        "change": -0.95,
+        "kd": 19.08,
+        "range8": 6.05,
+        "bullbear": 1.15
+      },
+      {
+        "date": "2026/12/16",
+        "close": 33.45,
+        "high": 34.55,
+        "low": 29.9,
+        "change": 2.05,
+        "kd": 28.39,
+        "range8": 4.65,
+        "bullbear": 1.32
+      },
+      {
+        "date": "2026/12/17",
+        "close": 33.4,
+        "high": 34.6,
+        "low": 32.8,
+        "change": -0.05,
+        "kd": 43.75,
+        "range8": 1.8,
+        "bullbear": 0.78
+      },
+      {
+        "date": "2026/12/18",
+        "close": 33.05,
+        "high": 34.35,
+        "low": 32.9,
+        "change": -0.35,
+        "kd": 51.51,
+        "range8": 1.45,
+        "bullbear": 0.74
       }
     ]
   },
@@ -23062,6 +23662,56 @@ const stockData = {
         "kd": 36.44,
         "range8": 1.85,
         "bullbear": 0.67
+      },
+      {
+        "date": "2026/12/14",
+        "close": 16.3,
+        "high": 17.75,
+        "low": 16.05,
+        "change": -0.15,
+        "kd": 28.17,
+        "range8": 1.7,
+        "bullbear": 0.47
+      },
+      {
+        "date": "2026/12/15",
+        "close": 16.15,
+        "high": 17.9,
+        "low": 15.9,
+        "change": -0.15,
+        "kd": 22.95,
+        "range8": 2.0,
+        "bullbear": 0.45
+      },
+      {
+        "date": "2026/12/16",
+        "close": 16.65,
+        "high": 17.0,
+        "low": 15.25,
+        "change": 0.5,
+        "kd": 32.91,
+        "range8": 1.75,
+        "bullbear": 0.57
+      },
+      {
+        "date": "2026/12/17",
+        "close": 17.2,
+        "high": 17.25,
+        "low": 16.05,
+        "change": 0.55,
+        "kd": 52.89,
+        "range8": 1.2,
+        "bullbear": 0.63
+      },
+      {
+        "date": "2026/12/18",
+        "close": 17.65,
+        "high": 17.65,
+        "low": 16.45,
+        "change": 0.45,
+        "kd": 68.59,
+        "range8": 1.2,
+        "bullbear": 0.82
       }
     ]
   },
@@ -24787,6 +25437,56 @@ const stockData = {
         "kd": 23.51,
         "range8": 8.75,
         "bullbear": 2.05
+      },
+      {
+        "date": "2026/12/14",
+        "close": 40.85,
+        "high": 49.3,
+        "low": 40.85,
+        "change": -0.8,
+        "kd": 15.67,
+        "range8": 8.45,
+        "bullbear": 1.32
+      },
+      {
+        "date": "2026/12/15",
+        "close": 40.2,
+        "high": 51.0,
+        "low": 39.15,
+        "change": -0.65,
+        "kd": 13.4,
+        "range8": 11.85,
+        "bullbear": 1.58
+      },
+      {
+        "date": "2026/12/16",
+        "close": 42.2,
+        "high": 46.85,
+        "low": 38.05,
+        "change": 2.0,
+        "kd": 19.62,
+        "range8": 8.8,
+        "bullbear": 1.72
+      },
+      {
+        "date": "2026/12/17",
+        "close": 43.9,
+        "high": 44.85,
+        "low": 43.05,
+        "change": 1.7,
+        "kd": 35.24,
+        "range8": 1.8,
+        "bullbear": 0.63
+      },
+      {
+        "date": "2026/12/18",
+        "close": 43.05,
+        "high": 45.35,
+        "low": 42.5,
+        "change": -0.85,
+        "kd": 44.59,
+        "range8": 2.85,
+        "bullbear": 1.27
       }
     ]
   },
@@ -26512,6 +27212,56 @@ const stockData = {
         "kd": 28.24,
         "range8": 3.0,
         "bullbear": 0.84
+      },
+      {
+        "date": "2026/12/14",
+        "close": 16.5,
+        "high": 18.4,
+        "low": 16.4,
+        "change": -0.1,
+        "kd": 22.16,
+        "range8": 2.0,
+        "bullbear": 0.44
+      },
+      {
+        "date": "2026/12/15",
+        "close": 16.25,
+        "high": 18.9,
+        "low": 16.2,
+        "change": -0.25,
+        "kd": 15.39,
+        "range8": 2.7,
+        "bullbear": 0.41
+      },
+      {
+        "date": "2026/12/16",
+        "close": 16.9,
+        "high": 18.0,
+        "low": 15.35,
+        "change": 0.65,
+        "kd": 24.81,
+        "range8": 2.65,
+        "bullbear": 0.65
+      },
+      {
+        "date": "2026/12/17",
+        "close": 17.1,
+        "high": 17.95,
+        "low": 16.9,
+        "change": 0.2,
+        "kd": 38.55,
+        "range8": 1.05,
+        "bullbear": 0.4
+      },
+      {
+        "date": "2026/12/18",
+        "close": 17.0,
+        "high": 17.7,
+        "low": 16.95,
+        "change": -0.1,
+        "kd": 46.85,
+        "range8": 0.75,
+        "bullbear": 0.35
       }
     ]
   },
@@ -28237,6 +28987,56 @@ const stockData = {
         "kd": 42.6,
         "range8": 1.95,
         "bullbear": 0.83
+      },
+      {
+        "date": "2026/12/14",
+        "close": 18.75,
+        "high": 20.45,
+        "low": 18.75,
+        "change": -0.4,
+        "kd": 28.4,
+        "range8": 1.7,
+        "bullbear": 0.48
+      },
+      {
+        "date": "2026/12/15",
+        "close": 18.89999961853027,
+        "high": 20.85,
+        "low": 18.55,
+        "change": 0.15,
+        "kd": 24.01,
+        "range8": 2.3,
+        "bullbear": 0.55
+      },
+      {
+        "date": "2026/12/16",
+        "close": 19.54999923706055,
+        "high": 20.15,
+        "low": 18.0,
+        "change": 0.65,
+        "kd": 34.14,
+        "range8": 2.15,
+        "bullbear": 0.73
+      },
+      {
+        "date": "2026/12/17",
+        "close": 20.29999923706055,
+        "high": 20.5,
+        "low": 18.85,
+        "change": 0.75,
+        "kd": 52.83,
+        "range8": 1.65,
+        "bullbear": 0.87
+      },
+      {
+        "date": "2026/12/18",
+        "close": 19.89999961853027,
+        "high": 20.7,
+        "low": 19.4,
+        "change": -0.4,
+        "kd": 58.68,
+        "range8": 1.3,
+        "bullbear": 0.76
       }
     ]
   },
@@ -29962,6 +30762,56 @@ const stockData = {
         "kd": 33.33,
         "range8": 6.4,
         "bullbear": 2.13
+      },
+      {
+        "date": "2026/12/14",
+        "close": 55.0,
+        "high": 62.0,
+        "low": 54.8,
+        "change": -1.1,
+        "kd": 23.11,
+        "range8": 7.2,
+        "bullbear": 1.66
+      },
+      {
+        "date": "2026/12/15",
+        "close": 53.5,
+        "high": 61.8,
+        "low": 53.3,
+        "change": -1.5,
+        "kd": 16.17,
+        "range8": 8.5,
+        "bullbear": 1.37
+      },
+      {
+        "date": "2026/12/16",
+        "close": 55.2,
+        "high": 58.5,
+        "low": 51.3,
+        "change": 1.7,
+        "kd": 23.16,
+        "range8": 7.2,
+        "bullbear": 1.66
+      },
+      {
+        "date": "2026/12/17",
+        "close": 57.4,
+        "high": 59.5,
+        "low": 56.2,
+        "change": 2.2,
+        "kd": 39.36,
+        "range8": 3.3,
+        "bullbear": 1.29
+      },
+      {
+        "date": "2026/12/18",
+        "close": 57.7,
+        "high": 59.2,
+        "low": 57.3,
+        "change": 0.3,
+        "kd": 51.34,
+        "range8": 1.9,
+        "bullbear": 0.97
       }
     ]
   },
@@ -33427,6 +34277,56 @@ const stockData = {
         "kd": 19.54,
         "range8": 4.45,
         "bullbear": 0.86
+      },
+      {
+        "date": "2026/12/14",
+        "close": 27.25,
+        "high": 31.15,
+        "low": 27.2,
+        "change": -0.35,
+        "kd": 13.38,
+        "range8": 3.95,
+        "bullbear": 0.52
+      },
+      {
+        "date": "2026/12/15",
+        "close": 26.6,
+        "high": 31.05,
+        "low": 26.4,
+        "change": -0.65,
+        "kd": 10.32,
+        "range8": 4.65,
+        "bullbear": 0.47
+      },
+      {
+        "date": "2026/12/16",
+        "close": 27.0,
+        "high": 29.6,
+        "low": 25.4,
+        "change": 0.4,
+        "kd": 16.32,
+        "range8": 4.2,
+        "bullbear": 0.68
+      },
+      {
+        "date": "2026/12/17",
+        "close": 27.2,
+        "high": 29.15,
+        "low": 27.1,
+        "change": 0.2,
+        "kd": 25.17,
+        "range8": 2.05,
+        "bullbear": 0.51
+      },
+      {
+        "date": "2026/12/18",
+        "close": 27.4,
+        "high": 28.95,
+        "low": 27.2,
+        "change": 0.2,
+        "kd": 33.45,
+        "range8": 1.75,
+        "bullbear": 0.58
       }
     ]
   },
@@ -35152,6 +36052,56 @@ const stockData = {
         "kd": 16.5,
         "range8": 9.65,
         "bullbear": 1.59
+      },
+      {
+        "date": "2026/12/14",
+        "close": 30.8,
+        "high": 39.6,
+        "low": 30.65,
+        "change": -1.2,
+        "kd": 11.47,
+        "range8": 8.95,
+        "bullbear": 1.02
+      },
+      {
+        "date": "2026/12/15",
+        "close": 30.15,
+        "high": 40.55,
+        "low": 29.7,
+        "change": -0.65,
+        "kd": 9.03,
+        "range8": 10.85,
+        "bullbear": 0.97
+      },
+      {
+        "date": "2026/12/16",
+        "close": 31.65,
+        "high": 37.25,
+        "low": 27.8,
+        "change": 1.5,
+        "kd": 16.09,
+        "range8": 9.45,
+        "bullbear": 1.52
+      },
+      {
+        "date": "2026/12/17",
+        "close": 33.55,
+        "high": 36.0,
+        "low": 32.6,
+        "change": 1.9,
+        "kd": 31.01,
+        "range8": 3.4,
+        "bullbear": 1.05
+      },
+      {
+        "date": "2026/12/18",
+        "close": 33.2,
+        "high": 35.85,
+        "low": 32.65,
+        "change": -0.35,
+        "kd": 42.62,
+        "range8": 3.2,
+        "bullbear": 1.36
       }
     ]
   },
@@ -36877,6 +37827,56 @@ const stockData = {
         "kd": 76.87,
         "range8": 1.15,
         "bullbear": 0.88
+      },
+      {
+        "date": "2026/12/14",
+        "close": 39.4,
+        "high": 39.7,
+        "low": 38.0,
+        "change": 0.5,
+        "kd": 79.45,
+        "range8": 1.7,
+        "bullbear": 1.35
+      },
+      {
+        "date": "2026/12/15",
+        "close": 38.85,
+        "high": 39.4,
+        "low": 38.5,
+        "change": -0.55,
+        "kd": 71.77,
+        "range8": 0.9,
+        "bullbear": 0.64
+      },
+      {
+        "date": "2026/12/16",
+        "close": 37.8,
+        "high": 38.8,
+        "low": 37.15,
+        "change": -1.05,
+        "kd": 56.34,
+        "range8": 1.65,
+        "bullbear": 0.92
+      },
+      {
+        "date": "2026/12/17",
+        "close": 37.6,
+        "high": 39.05,
+        "low": 37.6,
+        "change": -0.2,
+        "kd": 43.44,
+        "range8": 1.45,
+        "bullbear": 0.62
+      },
+      {
+        "date": "2026/12/18",
+        "close": 38.45,
+        "high": 41.35,
+        "low": 38.25,
+        "change": 0.85,
+        "kd": 39.28,
+        "range8": 3.1,
+        "bullbear": 1.21
       }
     ]
   },
@@ -38602,6 +39602,56 @@ const stockData = {
         "kd": 83.65,
         "range8": 0.7,
         "bullbear": 0.58
+      },
+      {
+        "date": "2026/12/14",
+        "close": 16.2,
+        "high": 16.35,
+        "low": 15.5,
+        "change": 0.0,
+        "kd": 81.1,
+        "range8": 0.85,
+        "bullbear": 0.68
+      },
+      {
+        "date": "2026/12/15",
+        "close": 16.15,
+        "high": 16.2,
+        "low": 15.5,
+        "change": -0.05,
+        "kd": 78.07,
+        "range8": 0.7,
+        "bullbear": 0.54
+      },
+      {
+        "date": "2026/12/16",
+        "close": 16.15,
+        "high": 16.25,
+        "low": 15.35,
+        "change": 0.0,
+        "kd": 76.05,
+        "range8": 0.9,
+        "bullbear": 0.68
+      },
+      {
+        "date": "2026/12/17",
+        "close": 16.15,
+        "high": 16.25,
+        "low": 15.25,
+        "change": 0.0,
+        "kd": 74.7,
+        "range8": 1.0,
+        "bullbear": 0.74
+      },
+      {
+        "date": "2026/12/18",
+        "close": 16.15,
+        "high": 16.5,
+        "low": 15.7,
+        "change": 0.0,
+        "kd": 73.8,
+        "range8": 0.8,
+        "bullbear": 0.59
       }
     ]
   },
@@ -40127,6 +41177,56 @@ const stockData = {
         "kd": 46.43,
         "range8": 2.35,
         "bullbear": 1.09
+      },
+      {
+        "date": "2026/12/14",
+        "close": 24.85,
+        "high": 27.3,
+        "low": 24.85,
+        "change": -0.45,
+        "kd": 36.19,
+        "range8": 2.45,
+        "bullbear": 0.88
+      },
+      {
+        "date": "2026/12/15",
+        "close": 24.95,
+        "high": 27.45,
+        "low": 24.6,
+        "change": 0.1,
+        "kd": 30.32,
+        "range8": 2.85,
+        "bullbear": 0.86
+      },
+      {
+        "date": "2026/12/16",
+        "close": 25.25,
+        "high": 26.0,
+        "low": 23.05,
+        "change": 0.3,
+        "kd": 35.65,
+        "range8": 2.95,
+        "bullbear": 1.05
+      },
+      {
+        "date": "2026/12/17",
+        "close": 26.3,
+        "high": 26.5,
+        "low": 24.3,
+        "change": 1.05,
+        "kd": 46.57,
+        "range8": 2.2,
+        "bullbear": 1.02
+      },
+      {
+        "date": "2026/12/18",
+        "close": 28.1,
+        "high": 28.1,
+        "low": 25.3,
+        "change": 1.8,
+        "kd": 64.38,
+        "range8": 2.8,
+        "bullbear": 1.8
       }
     ]
   },
@@ -41851,6 +42951,56 @@ const stockData = {
         "change": -0.7,
         "kd": 31.34,
         "range8": 1.3,
+        "bullbear": 0.4
+      },
+      {
+        "date": "2026/12/14",
+        "close": 22.35,
+        "high": 23.35,
+        "low": 22.2,
+        "change": 0.05,
+        "kd": 24.23,
+        "range8": 1.15,
+        "bullbear": 0.27
+      },
+      {
+        "date": "2026/12/15",
+        "close": 22.15,
+        "high": 23.7,
+        "low": 22.1,
+        "change": -0.2,
+        "kd": 17.19,
+        "range8": 1.6,
+        "bullbear": 0.27
+      },
+      {
+        "date": "2026/12/16",
+        "close": 22.6,
+        "high": 23.55,
+        "low": 22.2,
+        "change": 0.45,
+        "kd": 21.88,
+        "range8": 1.35,
+        "bullbear": 0.29
+      },
+      {
+        "date": "2026/12/17",
+        "close": 22.75,
+        "high": 23.5,
+        "low": 22.6,
+        "change": 0.15,
+        "kd": 29.53,
+        "range8": 0.9,
+        "bullbear": 0.26
+      },
+      {
+        "date": "2026/12/18",
+        "close": 22.65,
+        "high": 23.5,
+        "low": 22.25,
+        "change": -0.1,
+        "kd": 32.33,
+        "range8": 1.25,
         "bullbear": 0.4
       }
     ]
@@ -43577,6 +44727,56 @@ const stockData = {
         "kd": 45.9,
         "range8": 2.5,
         "bullbear": 1.14
+      },
+      {
+        "date": "2026/12/14",
+        "close": 57.0,
+        "high": 58.6,
+        "low": 55.4,
+        "change": 1.8,
+        "kd": 47.27,
+        "range8": 3.2,
+        "bullbear": 1.51
+      },
+      {
+        "date": "2026/12/15",
+        "close": 56.5,
+        "high": 58.8,
+        "low": 55.7,
+        "change": -0.5,
+        "kd": 43.79,
+        "range8": 3.1,
+        "bullbear": 1.35
+      },
+      {
+        "date": "2026/12/16",
+        "close": 55.7,
+        "high": 57.8,
+        "low": 53.6,
+        "change": -0.8,
+        "kd": 42.4,
+        "range8": 4.2,
+        "bullbear": 1.78
+      },
+      {
+        "date": "2026/12/17",
+        "close": 58.7,
+        "high": 58.9,
+        "low": 56.3,
+        "change": 3.0,
+        "kd": 60.34,
+        "range8": 2.6,
+        "bullbear": 1.56
+      },
+      {
+        "date": "2026/12/18",
+        "close": 58.7,
+        "high": 59.5,
+        "low": 57.6,
+        "change": 0.0,
+        "kd": 69.04,
+        "range8": 1.9,
+        "bullbear": 1.31
       }
     ]
   },
@@ -45302,6 +46502,56 @@ const stockData = {
         "kd": 18.99,
         "range8": 29.0,
         "bullbear": 5.5
+      },
+      {
+        "date": "2026/12/14",
+        "close": 209.0,
+        "high": 229.0,
+        "low": 206.5,
+        "change": 3.0,
+        "kd": 16.11,
+        "range8": 22.5,
+        "bullbear": 3.62
+      },
+      {
+        "date": "2026/12/15",
+        "close": 206.0,
+        "high": 229.5,
+        "low": 205.0,
+        "change": -3.0,
+        "kd": 12.1,
+        "range8": 24.5,
+        "bullbear": 2.96
+      },
+      {
+        "date": "2026/12/16",
+        "close": 212.0,
+        "high": 220.0,
+        "low": 201.0,
+        "change": 6.0,
+        "kd": 20.93,
+        "range8": 19.0,
+        "bullbear": 3.97
+      },
+      {
+        "date": "2026/12/17",
+        "close": 216.0,
+        "high": 218.0,
+        "low": 211.0,
+        "change": 4.0,
+        "kd": 40.27,
+        "range8": 7.0,
+        "bullbear": 2.81
+      },
+      {
+        "date": "2026/12/18",
+        "close": 222.5,
+        "high": 222.5,
+        "low": 213.0,
+        "change": 6.5,
+        "kd": 60.18,
+        "range8": 9.5,
+        "bullbear": 5.71
       }
     ]
   },
@@ -47027,6 +48277,56 @@ const stockData = {
         "kd": 18.93,
         "range8": 4.0,
         "bullbear": 0.75
+      },
+      {
+        "date": "2026/12/14",
+        "close": 45.1,
+        "high": 50.7,
+        "low": 44.75,
+        "change": 0.1,
+        "kd": 14.58,
+        "range8": 5.95,
+        "bullbear": 0.86
+      },
+      {
+        "date": "2026/12/15",
+        "close": 44.65,
+        "high": 49.55,
+        "low": 44.5,
+        "change": -0.45,
+        "kd": 10.53,
+        "range8": 5.05,
+        "bullbear": 0.53
+      },
+      {
+        "date": "2026/12/16",
+        "close": 46.0,
+        "high": 47.5,
+        "low": 43.05,
+        "change": 1.35,
+        "kd": 22.15,
+        "range8": 4.45,
+        "bullbear": 0.98
+      },
+      {
+        "date": "2026/12/17",
+        "close": 46.6,
+        "high": 46.95,
+        "low": 45.7,
+        "change": 0.6,
+        "kd": 41.36,
+        "range8": 1.25,
+        "bullbear": 0.51
+      },
+      {
+        "date": "2026/12/18",
+        "close": 45.95,
+        "high": 47.5,
+        "low": 45.95,
+        "change": -0.65,
+        "kd": 49.3,
+        "range8": 1.55,
+        "bullbear": 0.76
       }
     ]
   }
