@@ -4,16 +4,6 @@ const stockData = {
     "ticker": "00632R",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 10.91,
-        "high": 11.2,
-        "low": 9.69,
-        "change": -0.55,
-        "kd": 74.89,
-        "range8": 1.51,
-        "bullbear": 1.13
-      },
-      {
         "date": "2026/11/10",
         "close": 10.65,
         "high": 10.85,
@@ -318,16 +308,6 @@ const stockData = {
   "中鋼": {
     "ticker": "2002",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 18.55,
-        "high": 19.75,
-        "low": 18.5,
-        "change": 0.0,
-        "kd": 30.44,
-        "range8": 1.25,
-        "bullbear": 0.38
-      },
       {
         "date": "2026/11/10",
         "close": 18.65,
@@ -634,16 +614,6 @@ const stockData = {
     "ticker": "4133",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 20.1,
-        "high": 20.85,
-        "low": 19.75,
-        "change": 0.55,
-        "kd": 32.03,
-        "range8": 1.1,
-        "bullbear": 0.35
-      },
-      {
         "date": "2026/11/10",
         "close": 19.85,
         "high": 20.55,
@@ -948,16 +918,6 @@ const stockData = {
   "凌巨": {
     "ticker": "8105",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 12.75,
-        "high": 14.2,
-        "low": 12.3,
-        "change": 0.6,
-        "kd": 20.56,
-        "range8": 1.9,
-        "bullbear": 0.39
-      },
       {
         "date": "2026/11/10",
         "close": 12.4,
@@ -1264,16 +1224,6 @@ const stockData = {
     "ticker": "",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 41661.69921875,
-        "high": 47015.4492,
-        "low": 40347.2812,
-        "change": 1960.05,
-        "kd": 23.25,
-        "range8": 6668.168,
-        "bullbear": 1550.34
-      },
-      {
         "date": "2026/11/10",
         "close": 42711.921875,
         "high": 46139.7891,
@@ -1578,16 +1528,6 @@ const stockData = {
   "台橡": {
     "ticker": "2103",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 22.8,
-        "high": 28.05,
-        "low": 22.2,
-        "change": -0.25,
-        "kd": 9.77,
-        "range8": 5.85,
-        "bullbear": 0.57
-      },
       {
         "date": "2026/11/10",
         "close": 23.5,
@@ -1894,16 +1834,6 @@ const stockData = {
     "ticker": "1101",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 26.8,
-        "high": 28.45,
-        "low": 26.7,
-        "change": 0.05,
-        "kd": 40.25,
-        "range8": 1.75,
-        "bullbear": 0.7
-      },
-      {
         "date": "2026/11/10",
         "close": 27.3,
         "high": 28.45,
@@ -2208,16 +2138,6 @@ const stockData = {
   "台積電": {
     "ticker": "2330",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 2235.0,
-        "high": 2425.0,
-        "low": 2190.0,
-        "change": 100.0,
-        "kd": 28.63,
-        "range8": 235.0,
-        "bullbear": 67.28
-      },
       {
         "date": "2026/11/10",
         "close": 2285.0,
@@ -2524,16 +2444,6 @@ const stockData = {
     "ticker": "1310",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 8.19,
-        "high": 9.43,
-        "low": 8.1,
-        "change": 0.13,
-        "kd": 18.25,
-        "range8": 1.33,
-        "bullbear": 0.24
-      },
-      {
         "date": "2026/11/10",
         "close": 8.26,
         "high": 9.2,
@@ -2838,16 +2748,6 @@ const stockData = {
   "大立光": {
     "ticker": "",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 4925.0,
-        "high": 6315.0,
-        "low": 4550.0,
-        "change": 445.0,
-        "kd": 19.79,
-        "range8": 1765.0,
-        "bullbear": 349.29
-      },
       {
         "date": "2026/11/10",
         "close": 5065.0,
@@ -3154,16 +3054,6 @@ const stockData = {
     "ticker": "",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 117.5,
-        "high": 173.0,
-        "low": 117.0,
-        "change": -12.5,
-        "kd": 8.41,
-        "range8": 56.0,
-        "bullbear": 4.7
-      },
-      {
         "date": "2026/11/10",
         "close": 129.0,
         "high": 166.0,
@@ -3468,16 +3358,6 @@ const stockData = {
   "康舒": {
     "ticker": "",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 35.55,
-        "high": 41.2,
-        "low": 32.6,
-        "change": 3.2,
-        "kd": 19.11,
-        "range8": 8.6,
-        "bullbear": 1.64
-      },
       {
         "date": "2026/11/10",
         "close": 35.25,
@@ -3784,16 +3664,6 @@ const stockData = {
     "ticker": "3062",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 19.2,
-        "high": 22.45,
-        "low": 18.0,
-        "change": 1.2,
-        "kd": 20.17,
-        "range8": 4.45,
-        "bullbear": 0.89
-      },
-      {
         "date": "2026/11/10",
         "close": 19.35,
         "high": 21.7,
@@ -4098,16 +3968,6 @@ const stockData = {
   "揚明光": {
     "ticker": "",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 55.4,
-        "high": 71.1,
-        "low": 52.0,
-        "change": 4.0,
-        "kd": 14.72,
-        "range8": 19.1,
-        "bullbear": 2.81
-      },
       {
         "date": "2026/11/10",
         "close": 55.9,
@@ -4414,16 +4274,6 @@ const stockData = {
     "ticker": "3041",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 20.9,
-        "high": 24.3,
-        "low": 20.0,
-        "change": 1.15,
-        "kd": 23.7,
-        "range8": 4.3,
-        "bullbear": 1.01
-      },
-      {
         "date": "2026/11/10",
         "close": 21.1,
         "high": 23.45,
@@ -4728,16 +4578,6 @@ const stockData = {
   "新鉅科": {
     "ticker": "",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 23.10000038146973,
-        "high": 28.75,
-        "low": 22.1,
-        "change": 1.05,
-        "kd": 9.97,
-        "range8": 6.65,
-        "bullbear": 0.66
-      },
       {
         "date": "2026/11/10",
         "close": 23.14999961853027,
@@ -5044,16 +4884,6 @@ const stockData = {
     "ticker": "",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 65.6,
-        "high": 70.4,
-        "low": 60.7,
-        "change": 5.9,
-        "kd": 32.88,
-        "range8": 9.7,
-        "bullbear": 3.18
-      },
-      {
         "date": "2026/11/10",
         "close": 63.8,
         "high": 69.3,
@@ -5358,16 +5188,6 @@ const stockData = {
   "正崴": {
     "ticker": "2392",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 34.35,
-        "high": 39.5,
-        "low": 33.5,
-        "change": 0.35,
-        "kd": 16.16,
-        "range8": 6.0,
-        "bullbear": 0.96
-      },
       {
         "date": "2026/11/10",
         "close": 34.4,
@@ -5674,16 +5494,6 @@ const stockData = {
     "ticker": "",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 42.3,
-        "high": 56.9,
-        "low": 40.0,
-        "change": 1.95,
-        "kd": 13.63,
-        "range8": 16.9,
-        "bullbear": 2.3
-      },
-      {
         "date": "2026/11/10",
         "close": 44.6,
         "high": 52.8,
@@ -5988,16 +5798,6 @@ const stockData = {
   "興富發": {
     "ticker": "2542",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 37.85,
-        "high": 39.7,
-        "low": 37.65,
-        "change": 0.1,
-        "kd": 26.26,
-        "range8": 2.05,
-        "bullbear": 0.53
-      },
       {
         "date": "2026/11/10",
         "close": 37.2,
@@ -6304,16 +6104,6 @@ const stockData = {
     "ticker": "",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 17.5,
-        "high": 19.2,
-        "low": 17.0,
-        "change": 0.3,
-        "kd": 36.71,
-        "range8": 2.2,
-        "bullbear": 0.8
-      },
-      {
         "date": "2026/11/10",
         "close": 17.25,
         "high": 18.85,
@@ -6618,16 +6408,6 @@ const stockData = {
   "華孚": {
     "ticker": "6235",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 30.8,
-        "high": 35.65,
-        "low": 29.3,
-        "change": 1.6,
-        "kd": 21.89,
-        "range8": 6.35,
-        "bullbear": 1.39
-      },
       {
         "date": "2026/11/10",
         "close": 30.1,
@@ -6934,16 +6714,6 @@ const stockData = {
     "ticker": "8072",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 23.4,
-        "high": 25.9,
-        "low": 22.25,
-        "change": 0.65,
-        "kd": 28.78,
-        "range8": 3.65,
-        "bullbear": 1.05
-      },
-      {
         "date": "2026/11/10",
         "close": 23.15,
         "high": 25.45,
@@ -7248,16 +7018,6 @@ const stockData = {
   "陽明": {
     "ticker": "2609",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 57.5,
-        "high": 63.1,
-        "low": 56.6,
-        "change": 0.4,
-        "kd": 27.29,
-        "range8": 6.5,
-        "bullbear": 1.77
-      },
       {
         "date": "2026/11/10",
         "close": 58.2,
@@ -7564,16 +7324,6 @@ const stockData = {
     "ticker": "2317",
     "history": [
       {
-        "date": "2026/11/09",
-        "close": 239.0,
-        "high": 253.5,
-        "low": 226.5,
-        "change": 14.5,
-        "kd": 43.52,
-        "range8": 27.0,
-        "bullbear": 11.75
-      },
-      {
         "date": "2026/11/10",
         "close": 241.5,
         "high": 247.5,
@@ -7878,16 +7628,6 @@ const stockData = {
   "鴻準": {
     "ticker": "2354",
     "history": [
-      {
-        "date": "2026/11/09",
-        "close": 55.6,
-        "high": 62.7,
-        "low": 52.4,
-        "change": 3.5,
-        "kd": 23.55,
-        "range8": 10.3,
-        "bullbear": 2.42
-      },
       {
         "date": "2026/11/10",
         "close": 55.2,
